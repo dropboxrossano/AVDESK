@@ -1659,7 +1659,7 @@ function AVDESK_applicaINI(data){
     nome:      "Rossano Fracassa",           
     email:     "rossano.fracassa@gmail.com",
     mobile:    "+39 331 2007325",         
-    procedura: "AVDESK · Stimolazione Visiva — versione web 3.0.0 GRAPHICS          " +
+    procedura: "AVDESK · Stimolazione Visiva — versione web 3.0.1 GRAPHICS          " +
                "               Per informazioni sulla procedura, supporto o richieste di utilizzo, " +
                "contattare l'autore ai recapiti indicati."
   };
