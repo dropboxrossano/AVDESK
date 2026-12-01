@@ -5,7 +5,8 @@
 ![Dependencies](https://img.shields.io/badge/dipendenze-nessuna-3ecf8e?style=flat-square)
 ![License](https://img.shields.io/badge/licenza-Copyright%20%C2%A9%202026-e0a63e?style=flat-square)
 
-**AVDESK** è un'applicazione web client-side per esercizi di stimolazione visiva e misurazione dei tempi di reazione, sviluppata a partire dall'architettura dell'omonimo software desktop realizzato in Visual Basic 6.
+AVDESK è un'applicazione web client-side per esercizi di stimolazione visiva e misurazione dei tempi di reazione, utile per persone con emianopsia e impiegabile anche per l'esplorazione del campo visivo e perimetria, 
+evoluzione dall'architettura dell'omonimo software desktop in Visual Basic.
 
 🌐 **Demo online:** [avdesk.netlify.app](https://avdesk.netlify.app)
 
